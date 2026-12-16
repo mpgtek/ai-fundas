@@ -2,6 +2,7 @@
 ```
 python3 -m venv .venv
 source .venv/bin/activate
+export OPENAI_API_KEY="your-api-key"
 pip install -r requirements.txt
 ```
 
